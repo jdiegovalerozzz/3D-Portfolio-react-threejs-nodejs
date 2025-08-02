@@ -1,0 +1,14 @@
+{
+    "dataBase": [{
+      "database": "neondb",
+      "user": "neondb_owner",
+      "password": "npg_Qs1Xfc4IrNYb",
+      "host": "ep-long-frog-a8hvmtyc-pooler.eastus2.azure.neon.tech",
+      "port": 5432,
+      "ssl": true,
+      "max": 20,
+      "idleTimeoutMillis": 1000,
+      "connectionTimeoutMillis": 5000,
+      "maxUses": 7500
+    }]
+  }
